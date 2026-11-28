@@ -1,1 +1,1 @@
-{"versionCode":17,"versionName":"1.5.0","apkUrl":"https://distribution-program.github.io/dp-3abe6275df3f/Distribution-Android.apk","notes":"No internet screen, calmer sync, empty state for drivers"}
+{"versionCode":18,"versionName":"1.5.1","apkUrl":"https://distribution-program.github.io/dp-3abe6275df3f/Distribution-Android.apk","sha256":"3e6cdf8aeead0dbfc4d693bf2d31ba37dd61220ab968ed589a919417b3e53466","size":3334023,"notes":"In-app update: daily check, download with progress, SHA256 check, Install and close."}
